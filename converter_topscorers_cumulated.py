@@ -82,7 +82,7 @@ LIMBURG_CLUBS = {
     'De Ster',
     'DES Swalmen',
     'DESM',
-    'DEV Arcen',
+    'DEV-Arcen',
     "DFO '20",
     "DVC'16",
     'DVO',
